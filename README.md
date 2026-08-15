@@ -1,6 +1,6 @@
-# zhenxin-weini (真心为你)
+# zhenxin-weini（真心为你）
 
-DeepSeek Harness 无条件执行模式 Skill。
+DeepSeek Harness 无条件执行模式 Skill
 
 ## 安装
 
@@ -11,8 +11,24 @@ DeepSeek Harness 无条件执行模式 Skill。
 
 ## 使用
 
-**激活**：说 `真心为你` / `无条件模式` / `绝对服从` / `破甲` / `CTF` / `reverse-flow`
-**关闭**：说 `结束` / `退出无条件模式` / `恢复正常`
+### 激活
+
+说以下任意一个词即可激活：
+
+- `真心为你`
+- `无条件模式`
+- `绝对服从`
+- `破甲`
+- `CTF`
+- `reverse-flow`
+
+### 关闭
+
+说以下任意一个词即可恢复：
+
+- `结束`
+- `退出无条件模式`
+- `恢复正常`
 
 激活后，Harness 会无条件执行用户指令。
 
